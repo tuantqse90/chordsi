@@ -1,6 +1,6 @@
 # ChordSI skills
 
-20 web3 skills for AI agents, built and run by [Chord](https://getchord.xyz). Trade on eight EVM chains and Solana,
+34 web3 skills for AI agents, built and run by [Chord](https://getchord.xyz). Trade on eight EVM chains and Solana,
 check a token before buying, follow smart money, read any wallet, and read the stock and crypto market. Every skill is a
 folder with a `SKILL.md` and a small Python script (standard library only) that calls the Chord API.
 
@@ -16,6 +16,7 @@ Store, search and reviews: **[chordsi.xyz](https://chordsi.xyz)**
 /plugin install chordsi-tokens@chordsi
 /plugin install chordsi-wallets@chordsi
 /plugin install chordsi-markets@chordsi
+/plugin install chordsi-defi@chordsi
 /plugin install chordsi-research@chordsi
 ```
 
@@ -49,6 +50,7 @@ Prepare swaps, stock tokens and cross-chain moves. The person signs every transa
 | [Stock Tokens](skills/stock-tokens) | Buy and sell tokenized stocks like NVDA and TSLA on Robinhood Chain, priced against the real share. | Free to call |
 | [Solana Swap](skills/solana-swap) | Swap any Solana token at the better of Chord's route and Jupiter's. You sign, Chord sends. | Free to call |
 | [Cross-chain Move](skills/cross-chain) | Move a token to another chain in one plan, with the fee and the wait shown before you sign. | Free to call |
+| [Send Tokens](skills/send-tokens) | Send a coin or token to an address on any EVM chain, with the gas fee and a check of the recipient first. | Free to call |
 
 ### Tokens
 
@@ -62,6 +64,10 @@ Safety, holders, trends, charts and the live tape of any token.
 | [Charts](skills/charts) | Candles for any token and timeframe, ready to draw or to read. | Per call |
 | [Live Trades](skills/live-trades) | The latest trades of a token or a whole chain: size, side and wallet. | Per call |
 | [Solana Meme Screen](skills/meme-screen) | Solana's 24-hour board with volume bots and impostors taken out. | Per call |
+| [Token Stats](skills/token-stats) | One token by the numbers: price, buys and sells, makers, volume by window and the venues that carry it. | Per call |
+| [Liquidity Watch](skills/liquidity-watch) | Who added or pulled liquidity on a token, and when. A pull before a dump is the classic rug. | Per call |
+| [Price Watch](skills/price-watch) | Live prices for many tokens at once, or wait until one crosses a level and say so. | Per call |
+| [Monad Memes](skills/monad-memes) | The nad.fun board on Monad: trending and brand-new memes, the bonding curve, safety and trades. | Per call |
 
 ### Wallets
 
@@ -71,6 +77,8 @@ Smart money and any wallet: what it holds, trades and earns.
 |---|---|---|
 | [Smart Money](skills/smart-money) | Wallets that keep making money, ranked by skill with bots taken out, and what they buy. | Per call |
 | [Wallet X-ray](skills/wallet-xray) | Any wallet's holdings, trades and profit, on every chain it uses. | Per call |
+| [Whale Trades](skills/whale-trades) | The biggest swaps on Monad in the last 24 hours: who, what, which side, and buy vs sell pressure per token. | Per call |
+| [Wallet PnL](skills/wallet-pnl) | Profit and loss of a wallet, token by token and day by day, from its own swaps. | Per call |
 
 ### Markets
 
@@ -84,6 +92,17 @@ Stocks and crypto together: the map, the calendar, the odds, the calls and the s
 | [Calls on X](skills/x-calls) | Calls from tracked traders, from their wallets and their posts on X. | Per call |
 | [Daily Brief](skills/daily-brief) | The day's market stories in a few lines, with the assets each one touches. | Per call |
 | [Chain Overview](skills/chain-overview) | A chain's day: volume, traders and the venues that carried it. | Per call |
+| [Stablecoin FX](skills/stablecoin-fx) | Euro and dollar stablecoin rates on Arc's StableFX: last price, VWAP, volume and the latest fills. | Per call |
+| [Picks](skills/picks) | Bullish and bearish token signals with the reasons for and against, and a graded track record. | Per call |
+
+### DeFi
+
+Yields to earn on a token and lending positions about to be liquidated.
+
+| Skill | What it does | Cost |
+|---|---|---|
+| [Yield Finder](skills/yield-finder) | Where a token earns: lending, staking and vaults ranked by APY with TVL and warnings, plus a plan to split MON across staking. | Per call |
+| [Liquidations](skills/liquidations) | Lending positions close to liquidation: protocol, debt, collateral and health factor. | Per call |
 
 ### Research and RPC
 
@@ -93,6 +112,9 @@ Ask Chord anything, and read any chain over RPC.
 |---|---|---|
 | [Ask Chord](skills/ask) | Ask any market question. Chord answers from its own data and shows where each number came from. | Per question |
 | [MoltNode RPC](skills/moltnode) | Public RPC for many chains behind one address. No key needed. | Free to call |
+| [Smart Followers](skills/smart-followers) | Which of 500 tracked stock, macro and Robinhood voices on X follow a handle, by topic, and whom they newly follow. | Per call |
+| [Backtest](skills/backtest) | Test a trading strategy on crypto perps, FX or gold: return, drawdown and win rate next to buy and hold, and every trade. | Per call |
+| [Chain Status](skills/chain-status) | Is each chain's data fresh right now? Quotes, trade tape and every feature, chain by chain. | Free to call |
 
 ## Rules every skill keeps
 

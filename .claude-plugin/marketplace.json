@@ -4,8 +4,8 @@
     "name": "Chord"
   },
   "metadata": {
-    "description": "ChordSI: 20 web3 skills for agents, built and run by Chord (chordsi.xyz)",
-    "version": "73a579ba"
+    "description": "ChordSI: 34 web3 skills for agents, built and run by Chord (chordsi.xyz)",
+    "version": "bdfd35cd"
   },
   "plugins": [
     {
@@ -17,7 +17,8 @@
         "./skills/swap",
         "./skills/stock-tokens",
         "./skills/solana-swap",
-        "./skills/cross-chain"
+        "./skills/cross-chain",
+        "./skills/send-tokens"
       ]
     },
     {
@@ -31,7 +32,11 @@
         "./skills/trending",
         "./skills/charts",
         "./skills/live-trades",
-        "./skills/meme-screen"
+        "./skills/meme-screen",
+        "./skills/token-stats",
+        "./skills/liquidity-watch",
+        "./skills/price-watch",
+        "./skills/monad-memes"
       ]
     },
     {
@@ -41,7 +46,9 @@
       "strict": false,
       "skills": [
         "./skills/smart-money",
-        "./skills/wallet-xray"
+        "./skills/wallet-xray",
+        "./skills/whale-trades",
+        "./skills/wallet-pnl"
       ]
     },
     {
@@ -55,7 +62,19 @@
         "./skills/odds",
         "./skills/x-calls",
         "./skills/daily-brief",
-        "./skills/chain-overview"
+        "./skills/chain-overview",
+        "./skills/stablecoin-fx",
+        "./skills/picks"
+      ]
+    },
+    {
+      "name": "chordsi-defi",
+      "description": "DeFi: Yields to earn on a token and lending positions about to be liquidated.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/yield-finder",
+        "./skills/liquidations"
       ]
     },
     {
@@ -65,7 +84,10 @@
       "strict": false,
       "skills": [
         "./skills/ask",
-        "./skills/moltnode"
+        "./skills/moltnode",
+        "./skills/smart-followers",
+        "./skills/backtest",
+        "./skills/chain-status"
       ]
     }
   ]
