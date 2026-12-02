@@ -1,0 +1,110 @@
+# ChordSI skills
+
+20 web3 skills for AI agents, built and run by [Chord](https://getchord.xyz). Trade on eight EVM chains and Solana,
+check a token before buying, follow smart money, read any wallet, and read the stock and crypto market. Every skill is a
+folder with a `SKILL.md` and a small Python script (standard library only) that calls the Chord API.
+
+Store, search and reviews: **[chordsi.xyz](https://chordsi.xyz)**
+
+## Install
+
+**Claude Code, as plugins** (one plugin per category):
+
+```
+/plugin marketplace add tuantqse90/chordsi
+/plugin install chordsi-trade@chordsi
+/plugin install chordsi-tokens@chordsi
+/plugin install chordsi-wallets@chordsi
+/plugin install chordsi-markets@chordsi
+/plugin install chordsi-research@chordsi
+```
+
+**One skill, as files** (Claude Code reads `~/.claude/skills`; any agent that reads `SKILL.md` folders works the same way):
+
+```bash
+mkdir -p ~/.claude/skills && curl -fsSL https://chordsi.xyz/skills/token-check.tar.gz | tar -xz -C ~/.claude/skills
+```
+
+or copy `skills/<name>/` from this repo.
+
+**Over MCP** (your agent searches the store and installs what it needs):
+
+```bash
+claude mcp add --transport http chordsi https://chordsi.xyz/mcp
+```
+
+## API key and cost
+
+Skills read `CHORD_API_KEY`. Get one free at [chordsi.xyz/me](https://chordsi.xyz/me): sign in with Google, email (the same account as getchord.xyz) or a browser wallet. Installing is free. Trade skills are free to call. Every key gets 300 calls and 5 Ask Chord questions free in any 30 days; after that a call costs $0.006 and a question $0.05, taken from a credit you top up with one signed USDC transfer (USDG on Robinhood Chain) on Monad, Avalanche, Robinhood Chain, Arc or Arbitrum.
+
+## Skills
+
+### Trade
+
+Prepare swaps, stock tokens and cross-chain moves. The person signs every transaction.
+
+| Skill | What it does | Cost |
+|---|---|---|
+| [Swap](skills/swap) | Best route for any token swap. Your agent builds the transaction, you sign it. | Free to call |
+| [Stock Tokens](skills/stock-tokens) | Buy and sell tokenized stocks like NVDA and TSLA on Robinhood Chain, priced against the real share. | Free to call |
+| [Solana Swap](skills/solana-swap) | Swap any Solana token at the better of Chord's route and Jupiter's. You sign, Chord sends. | Free to call |
+| [Cross-chain Move](skills/cross-chain) | Move a token to another chain in one plan, with the fee and the wait shown before you sign. | Free to call |
+
+### Tokens
+
+Safety, holders, trends, charts and the live tape of any token.
+
+| Skill | What it does | Cost |
+|---|---|---|
+| [Token Check](skills/token-check) | Is this token safe to buy? Owner powers, a test buy and sell, and taxes, in one answer. | Per call |
+| [Holders](skills/holders) | Who holds a token and how much the top wallets own. | Per call |
+| [Trending and New](skills/trending) | Tokens moving now and fresh launches on a chain, with volume and buyers. | Per call |
+| [Charts](skills/charts) | Candles for any token and timeframe, ready to draw or to read. | Per call |
+| [Live Trades](skills/live-trades) | The latest trades of a token or a whole chain: size, side and wallet. | Per call |
+| [Solana Meme Screen](skills/meme-screen) | Solana's 24-hour board with volume bots and impostors taken out. | Per call |
+
+### Wallets
+
+Smart money and any wallet: what it holds, trades and earns.
+
+| Skill | What it does | Cost |
+|---|---|---|
+| [Smart Money](skills/smart-money) | Wallets that keep making money, ranked by skill with bots taken out, and what they buy. | Per call |
+| [Wallet X-ray](skills/wallet-xray) | Any wallet's holdings, trades and profit, on every chain it uses. | Per call |
+
+### Markets
+
+Stocks and crypto together: the map, the calendar, the odds, the calls and the story of the day.
+
+| Skill | What it does | Cost |
+|---|---|---|
+| [Market Map](skills/market-map) | Where money moved today across stocks and crypto, sector by sector. | Per call |
+| [Market Calendar](skills/calendar) | Earnings, Fed meetings, data releases and market hours for the days ahead. | Per call |
+| [Prediction Odds](skills/odds) | What prediction markets price for the events that move markets. | Per call |
+| [Calls on X](skills/x-calls) | Calls from tracked traders, from their wallets and their posts on X. | Per call |
+| [Daily Brief](skills/daily-brief) | The day's market stories in a few lines, with the assets each one touches. | Per call |
+| [Chain Overview](skills/chain-overview) | A chain's day: volume, traders and the venues that carried it. | Per call |
+
+### Research and RPC
+
+Ask Chord anything, and read any chain over RPC.
+
+| Skill | What it does | Cost |
+|---|---|---|
+| [Ask Chord](skills/ask) | Ask any market question. Chord answers from its own data and shows where each number came from. | Per question |
+| [MoltNode RPC](skills/moltnode) | Public RPC for many chains behind one address. No key needed. | Free to call |
+
+## Rules every skill keeps
+
+- It reads data, or prepares an unsigned transaction. It never signs, and never asks for a private key or a seed phrase.
+- A trade skill shows the amount, route, fee and minimum received, and waits for the person's yes before it builds anything.
+- It never prints your API key.
+- Exit codes: 0 done, 1 the API did not answer, 2 bad input, 3 ask the person (several tokens match), 4 out of free calls or credit.
+
+## Contributing
+
+Every skill here is built and tested by Chord against the same API. Issues and fixes are welcome. To list your own skill when the store opens to other builders, leave it at [chordsi.xyz/publish](https://chordsi.xyz/publish).
+
+## License
+
+MIT. See [LICENSE](LICENSE).

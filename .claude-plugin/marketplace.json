@@ -1,0 +1,72 @@
+{
+  "name": "chordsi",
+  "owner": {
+    "name": "Chord"
+  },
+  "metadata": {
+    "description": "ChordSI: 20 web3 skills for agents, built and run by Chord (chordsi.xyz)",
+    "version": "73a579ba"
+  },
+  "plugins": [
+    {
+      "name": "chordsi-trade",
+      "description": "Trade: Prepare swaps, stock tokens and cross-chain moves. The person signs every transaction.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/swap",
+        "./skills/stock-tokens",
+        "./skills/solana-swap",
+        "./skills/cross-chain"
+      ]
+    },
+    {
+      "name": "chordsi-tokens",
+      "description": "Tokens: Safety, holders, trends, charts and the live tape of any token.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/token-check",
+        "./skills/holders",
+        "./skills/trending",
+        "./skills/charts",
+        "./skills/live-trades",
+        "./skills/meme-screen"
+      ]
+    },
+    {
+      "name": "chordsi-wallets",
+      "description": "Wallets: Smart money and any wallet: what it holds, trades and earns.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/smart-money",
+        "./skills/wallet-xray"
+      ]
+    },
+    {
+      "name": "chordsi-markets",
+      "description": "Markets: Stocks and crypto together: the map, the calendar, the odds, the calls and the story of the day.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/market-map",
+        "./skills/calendar",
+        "./skills/odds",
+        "./skills/x-calls",
+        "./skills/daily-brief",
+        "./skills/chain-overview"
+      ]
+    },
+    {
+      "name": "chordsi-research",
+      "description": "Research and RPC: Ask Chord anything, and read any chain over RPC.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ask",
+        "./skills/moltnode"
+      ]
+    }
+  ]
+}
