@@ -1,0 +1,11 @@
+{
+  "name": "chordsi",
+  "version": "1.0.0",
+  "description": "ChordSI is Chord's store of web3 Agent Skills and a hosted MCP server: token safety checks, holders and charts, smart money and wallet PnL, approval and scam checks, market maps and calendars, yields, and swaps your own wallet signs. The skills never sign and never ask for a private key.",
+  "mcpServers": {
+    "chordsi": {
+      "httpUrl": "https://chordsi.xyz/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

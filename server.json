@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "xyz.chordsi/chordsi",
+  "title": "ChordSI",
+  "description": "Web3 skills for AI agents by Chord: token checks, wallet PnL, smart money, swaps you sign.",
+  "version": "1.0.0",
+  "websiteUrl": "https://chordsi.xyz/agents",
+  "repository": {
+    "url": "https://github.com/tuantqse90/chordsi",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chordsi.xyz/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://chordsi.xyz/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}

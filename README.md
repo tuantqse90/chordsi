@@ -35,6 +35,8 @@ or copy `skills/<name>/` from this repo.
 claude mcp add --transport http chordsi https://chordsi.xyz/mcp
 ```
 
+**Other agents**: Gemini CLI `gemini extensions install https://github.com/tuantqse90/chordsi` · Codex reads `.codex-plugin/plugin.json` · `npx skills add tuantqse90/chordsi` · any MCP client: `https://chordsi.xyz/mcp` (Streamable HTTP; `server.json` is the official MCP Registry entry `xyz.chordsi/chordsi`).
+
 ## API key and cost
 
 Skills read `CHORD_API_KEY`. Get one free at [chordsi.xyz/me](https://chordsi.xyz/me): sign in with Google, email (the same account as getchord.xyz) or a browser wallet. Installing is free. Trade skills are free to call. Every key gets 300 calls and 5 Ask Chord questions free in any 30 days; after that a call costs $0.006 and a question $0.05, taken from a credit you top up with one signed USDC transfer (USDG on Robinhood Chain) on Monad, Avalanche, Robinhood Chain, Arc or Arbitrum.
