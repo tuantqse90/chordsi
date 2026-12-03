@@ -1,6 +1,6 @@
 # ChordSI skills
 
-40 web3 skills for AI agents, built and run by [Chord](https://getchord.xyz). Trade on eight EVM chains and Solana,
+46 web3 skills for AI agents, built and run by [Chord](https://getchord.xyz). Trade on eight EVM chains and Solana,
 check a token before buying, follow smart money, read any wallet, and read the stock and crypto market. Every skill is a
 folder with a `SKILL.md` and a small Python script (standard library only) that calls the Chord API.
 
@@ -71,6 +71,8 @@ Safety, holders, trends, charts and the live tape of any token.
 | [Monad Memes](skills/monad-memes) | The nad.fun board on Monad: trending and brand-new memes, the bonding curve, safety and trades. | Per call |
 | [BSC Movers Screen](skills/bsc-movers) | Today's biggest BNB Chain movers, each with Chord's safety verdict: honeypot, tax, owner powers. | Per call |
 | [BSC Big Trades](skills/bsc-big-trades) | Where the big money is going on BNB Chain now: large buys and sells per token, with tx links. | Per call |
+| [BSC Token PnL](skills/bsc-token-pnl) | Which side is in profit on one BNB Chain token: winners vs losers, holders vs cost, top wallets. | Per call |
+| [BSC Early Buyers](skills/bsc-early-buyers) | The first wallets to buy a BNB Chain token: who still holds, who sold, same-block groups. | Per call |
 
 ### Wallets
 
@@ -82,6 +84,9 @@ Smart money and any wallet: what it holds, trades and earns.
 | [Wallet X-ray](skills/wallet-xray) | Any wallet's holdings, trades and profit, on every chain it uses. | Per call |
 | [Whale Trades](skills/whale-trades) | The biggest swaps on Monad in the last 24 hours: who, what, which side, and buy vs sell pressure per token. | Per call |
 | [Wallet PnL](skills/wallet-pnl) | Profit and loss of a wallet, token by token and day by day, from its own swaps. | Per call |
+| [BSC Top Traders](skills/bsc-top-traders) | The last 24 hours' most profitable wallets on BNB Chain, up to 100, bots and scam tokens left out. | Per call |
+| [BSC Smart Buys](skills/bsc-smart-buys) | What BNB Chain's 100 most profitable wallets bought and sold in the last 1, 4 or 12 hours. | Per call |
+| [BSC Trader Score](skills/bsc-trader-score) | A scorecard of one BNB Chain wallet: PnL, win rate, pace, bot signs and its rank today. | Per call |
 
 ### Wallet safety
 
@@ -108,6 +113,7 @@ Stocks and crypto together: the map, the calendar, the odds, the calls and the s
 | [Stablecoin FX](skills/stablecoin-fx) | Euro and dollar stablecoin rates on Arc's StableFX: last price, VWAP, volume and the latest fills. | Per call |
 | [Picks](skills/picks) | Bullish and bearish token signals with the reasons for and against, and a graded track record. | Per call |
 | [BSC Pulse](skills/bsc-pulse) | BNB Chain's day in one answer: volume vs yesterday, the venue race, top tokens and movers. | Per call |
+| [BSC Winning Tokens](skills/bsc-winning-tokens) | Where traders made and lost the most on BNB Chain today, and when a few wallets took it all. | Per call |
 
 ### DeFi
 

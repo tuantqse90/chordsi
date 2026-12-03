@@ -4,8 +4,8 @@
     "name": "Chord"
   },
   "metadata": {
-    "description": "ChordSI: 40 web3 skills for agents, built and run by Chord (chordsi.xyz)",
-    "version": "40ce15bf"
+    "description": "ChordSI: 46 web3 skills for agents, built and run by Chord (chordsi.xyz)",
+    "version": "d78099ba"
   },
   "plugins": [
     {
@@ -38,7 +38,9 @@
         "./skills/price-watch",
         "./skills/monad-memes",
         "./skills/bsc-movers",
-        "./skills/bsc-big-trades"
+        "./skills/bsc-big-trades",
+        "./skills/bsc-token-pnl",
+        "./skills/bsc-early-buyers"
       ]
     },
     {
@@ -50,7 +52,10 @@
         "./skills/smart-money",
         "./skills/wallet-xray",
         "./skills/whale-trades",
-        "./skills/wallet-pnl"
+        "./skills/wallet-pnl",
+        "./skills/bsc-top-traders",
+        "./skills/bsc-smart-buys",
+        "./skills/bsc-trader-score"
       ]
     },
     {
@@ -78,7 +83,8 @@
         "./skills/chain-overview",
         "./skills/stablecoin-fx",
         "./skills/picks",
-        "./skills/bsc-pulse"
+        "./skills/bsc-pulse",
+        "./skills/bsc-winning-tokens"
       ]
     },
     {
