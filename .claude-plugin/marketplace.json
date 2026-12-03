@@ -4,8 +4,8 @@
     "name": "Chord"
   },
   "metadata": {
-    "description": "ChordSI: 34 web3 skills for agents, built and run by Chord (chordsi.xyz)",
-    "version": "1f83f483"
+    "description": "ChordSI: 40 web3 skills for agents, built and run by Chord (chordsi.xyz)",
+    "version": "40ce15bf"
   },
   "plugins": [
     {
@@ -36,7 +36,9 @@
         "./skills/token-stats",
         "./skills/liquidity-watch",
         "./skills/price-watch",
-        "./skills/monad-memes"
+        "./skills/monad-memes",
+        "./skills/bsc-movers",
+        "./skills/bsc-big-trades"
       ]
     },
     {
@@ -52,6 +54,17 @@
       ]
     },
     {
+      "name": "chordsi-safety",
+      "description": "Wallet safety: Check approvals, addresses, links and anything you are asked to sign, before it costs you.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/approval-check",
+        "./skills/sign-check",
+        "./skills/scam-check"
+      ]
+    },
+    {
       "name": "chordsi-markets",
       "description": "Markets: Stocks and crypto together: the map, the calendar, the odds, the calls and the story of the day.",
       "source": "./",
@@ -64,7 +77,8 @@
         "./skills/daily-brief",
         "./skills/chain-overview",
         "./skills/stablecoin-fx",
-        "./skills/picks"
+        "./skills/picks",
+        "./skills/bsc-pulse"
       ]
     },
     {

@@ -1,6 +1,6 @@
 # ChordSI skills
 
-34 web3 skills for AI agents, built and run by [Chord](https://getchord.xyz). Trade on eight EVM chains and Solana,
+40 web3 skills for AI agents, built and run by [Chord](https://getchord.xyz). Trade on eight EVM chains and Solana,
 check a token before buying, follow smart money, read any wallet, and read the stock and crypto market. Every skill is a
 folder with a `SKILL.md` and a small Python script (standard library only) that calls the Chord API.
 
@@ -15,6 +15,7 @@ Store, search and reviews: **[chordsi.xyz](https://chordsi.xyz)**
 /plugin install chordsi-trade@chordsi
 /plugin install chordsi-tokens@chordsi
 /plugin install chordsi-wallets@chordsi
+/plugin install chordsi-safety@chordsi
 /plugin install chordsi-markets@chordsi
 /plugin install chordsi-defi@chordsi
 /plugin install chordsi-research@chordsi
@@ -68,6 +69,8 @@ Safety, holders, trends, charts and the live tape of any token.
 | [Liquidity Watch](skills/liquidity-watch) | Who added or pulled liquidity on a token, and when. A pull before a dump is the classic rug. | Per call |
 | [Price Watch](skills/price-watch) | Live prices for many tokens at once, or wait until one crosses a level and say so. | Per call |
 | [Monad Memes](skills/monad-memes) | The nad.fun board on Monad: trending and brand-new memes, the bonding curve, safety and trades. | Per call |
+| [BSC Movers Screen](skills/bsc-movers) | Today's biggest BNB Chain movers, each with Chord's safety verdict: honeypot, tax, owner powers. | Per call |
+| [BSC Big Trades](skills/bsc-big-trades) | Where the big money is going on BNB Chain now: large buys and sells per token, with tx links. | Per call |
 
 ### Wallets
 
@@ -79,6 +82,16 @@ Smart money and any wallet: what it holds, trades and earns.
 | [Wallet X-ray](skills/wallet-xray) | Any wallet's holdings, trades and profit, on every chain it uses. | Per call |
 | [Whale Trades](skills/whale-trades) | The biggest swaps on Monad in the last 24 hours: who, what, which side, and buy vs sell pressure per token. | Per call |
 | [Wallet PnL](skills/wallet-pnl) | Profit and loss of a wallet, token by token and day by day, from its own swaps. | Per call |
+
+### Wallet safety
+
+Check approvals, addresses, links and anything you are asked to sign, before it costs you.
+
+| Skill | What it does | Cost |
+|---|---|---|
+| [Approval Check](skills/approval-check) | What can spend your tokens right now, what it can take, and the revoke for each risky one. | Per call |
+| [Sign Check](skills/sign-check) | Before you sign: what a transaction or signature request really does, and what is wrong with it. | Per call |
+| [Scam Check](skills/scam-check) | Before you send to an address or open a link: a poisoned look-alike, a flagged wallet, or phishing. | Per call |
 
 ### Markets
 
@@ -94,6 +107,7 @@ Stocks and crypto together: the map, the calendar, the odds, the calls and the s
 | [Chain Overview](skills/chain-overview) | A chain's day: volume, traders and the venues that carried it. | Per call |
 | [Stablecoin FX](skills/stablecoin-fx) | Euro and dollar stablecoin rates on Arc's StableFX: last price, VWAP, volume and the latest fills. | Per call |
 | [Picks](skills/picks) | Bullish and bearish token signals with the reasons for and against, and a graded track record. | Per call |
+| [BSC Pulse](skills/bsc-pulse) | BNB Chain's day in one answer: volume vs yesterday, the venue race, top tokens and movers. | Per call |
 
 ### DeFi
 
