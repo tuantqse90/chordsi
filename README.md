@@ -1,6 +1,6 @@
 # ChordSI skills
 
-46 web3 skills for AI agents, built and run by [Chord](https://getchord.xyz). Trade on eight EVM chains and Solana,
+64 web3 skills for AI agents, built and run by [Chord](https://getchord.xyz). Trade on eight EVM chains and Solana,
 check a token before buying, follow smart money, read any wallet, and read the stock and crypto market. Every skill is a
 folder with a `SKILL.md` and a small Python script (standard library only) that calls the Chord API.
 
@@ -75,6 +75,14 @@ Safety, holders, trends, charts and the live tape of any token.
 | <img src="skills/bsc-big-trades/icon.svg" width="40" height="40" alt=""> | [BSC Big Trades](skills/bsc-big-trades) | Where the big money is going on BNB Chain now: large buys and sells per token, with tx links. | Per call |
 | <img src="skills/bsc-token-pnl/icon.svg" width="40" height="40" alt=""> | [BSC Token PnL](skills/bsc-token-pnl) | Which side is in profit on one BNB Chain token: winners vs losers, holders vs cost, top wallets. | Per call |
 | <img src="skills/bsc-early-buyers/icon.svg" width="40" height="40" alt=""> | [BSC Early Buyers](skills/bsc-early-buyers) | The first wallets to buy a BNB Chain token: who still holds, who sold, same-block groups. | Per call |
+| <img src="skills/arbitrum-movers/icon.svg" width="40" height="40" alt=""> | [Arbitrum Movers Screen](skills/arbitrum-movers) | Today's biggest Arbitrum One movers, each with Chord's safety verdict: honeypot, tax, owner powers. | Per call |
+| <img src="skills/arbitrum-big-trades/icon.svg" width="40" height="40" alt=""> | [Arbitrum Big Trades](skills/arbitrum-big-trades) | Where the big money is going on Arbitrum One now: large buys and sells per token, with tx links. | Per call |
+| <img src="skills/arbitrum-token-pnl/icon.svg" width="40" height="40" alt=""> | [Arbitrum Token PnL](skills/arbitrum-token-pnl) | Which side is in profit on one Arbitrum One token: winners vs losers, holders vs cost, top wallets. | Per call |
+| <img src="skills/arbitrum-early-buyers/icon.svg" width="40" height="40" alt=""> | [Arbitrum Early Buyers](skills/arbitrum-early-buyers) | The first wallets to buy an Arbitrum One token: who still holds, who sold, same-block groups. | Per call |
+| <img src="skills/robinhood-movers/icon.svg" width="40" height="40" alt=""> | [Robinhood Chain Movers Screen](skills/robinhood-movers) | Today's biggest Robinhood Chain movers, each with Chord's safety verdict: honeypot, tax, owner powers, copied tickers. | Per call |
+| <img src="skills/robinhood-big-trades/icon.svg" width="40" height="40" alt=""> | [Robinhood Chain Big Trades](skills/robinhood-big-trades) | Where the big money is going on Robinhood Chain now: large buys and sells per token, stock tokens marked, with tx links. | Per call |
+| <img src="skills/robinhood-token-pnl/icon.svg" width="40" height="40" alt=""> | [Robinhood Chain Token PnL](skills/robinhood-token-pnl) | Which side is in profit on one Robinhood Chain token: winners vs losers, holders vs cost, stock token or copy. | Per call |
+| <img src="skills/robinhood-early-buyers/icon.svg" width="40" height="40" alt=""> | [Robinhood Chain Early Buyers](skills/robinhood-early-buyers) | The first wallets to buy a Robinhood Chain token: who still holds, who sold, same-block groups. | Per call |
 
 ### Wallets
 
@@ -89,6 +97,12 @@ Smart money and any wallet: what it holds, trades and earns.
 | <img src="skills/bsc-top-traders/icon.svg" width="40" height="40" alt=""> | [BSC Top Traders](skills/bsc-top-traders) | The last 24 hours' most profitable wallets on BNB Chain, up to 100, bots and scam tokens left out. | Per call |
 | <img src="skills/bsc-smart-buys/icon.svg" width="40" height="40" alt=""> | [BSC Smart Buys](skills/bsc-smart-buys) | What BNB Chain's 100 most profitable wallets bought and sold in the last 1, 4 or 12 hours. | Per call |
 | <img src="skills/bsc-trader-score/icon.svg" width="40" height="40" alt=""> | [BSC Trader Score](skills/bsc-trader-score) | A scorecard of one BNB Chain wallet: PnL, win rate, pace, bot signs and its rank today. | Per call |
+| <img src="skills/arbitrum-top-traders/icon.svg" width="40" height="40" alt=""> | [Arbitrum Top Traders](skills/arbitrum-top-traders) | The last 24 hours' most profitable wallets on Arbitrum One, up to 100, bots and scam tokens left out. | Per call |
+| <img src="skills/arbitrum-smart-buys/icon.svg" width="40" height="40" alt=""> | [Arbitrum Smart Buys](skills/arbitrum-smart-buys) | What Arbitrum One's 100 most profitable wallets bought and sold in the last 1, 4 or 12 hours. | Per call |
+| <img src="skills/arbitrum-trader-score/icon.svg" width="40" height="40" alt=""> | [Arbitrum Trader Score](skills/arbitrum-trader-score) | A scorecard of one Arbitrum One wallet: PnL, win rate, pace, bot signs and its rank today. | Per call |
+| <img src="skills/robinhood-top-traders/icon.svg" width="40" height="40" alt=""> | [Robinhood Chain Top Traders](skills/robinhood-top-traders) | The last 24 hours' most profitable wallets on Robinhood Chain, up to 100, bots and scam tokens left out. | Per call |
+| <img src="skills/robinhood-smart-buys/icon.svg" width="40" height="40" alt=""> | [Robinhood Chain Smart Buys](skills/robinhood-smart-buys) | What Robinhood Chain's 100 most profitable wallets bought and sold in the last 12 hours, with wallet coverage. | Per call |
+| <img src="skills/robinhood-trader-score/icon.svg" width="40" height="40" alt=""> | [Robinhood Chain Trader Score](skills/robinhood-trader-score) | A scorecard of one Robinhood Chain wallet: PnL, win rate, best tokens, bot signs and its rank today. | Per call |
 
 ### Wallet safety
 
@@ -116,6 +130,10 @@ Stocks and crypto together: the map, the calendar, the odds, the calls and the s
 | <img src="skills/picks/icon.svg" width="40" height="40" alt=""> | [Picks](skills/picks) | Bullish and bearish token signals with the reasons for and against, and a graded track record. | Per call |
 | <img src="skills/bsc-pulse/icon.svg" width="40" height="40" alt=""> | [BSC Pulse](skills/bsc-pulse) | BNB Chain's day in one answer: volume vs yesterday, the venue race, top tokens and movers. | Per call |
 | <img src="skills/bsc-winning-tokens/icon.svg" width="40" height="40" alt=""> | [BSC Winning Tokens](skills/bsc-winning-tokens) | Where traders made and lost the most on BNB Chain today, and when a few wallets took it all. | Per call |
+| <img src="skills/arbitrum-pulse/icon.svg" width="40" height="40" alt=""> | [Arbitrum Pulse](skills/arbitrum-pulse) | Arbitrum One's day in one answer: volume vs yesterday, the venue race, top tokens and movers. | Per call |
+| <img src="skills/arbitrum-winning-tokens/icon.svg" width="40" height="40" alt=""> | [Arbitrum Winning Tokens](skills/arbitrum-winning-tokens) | Where traders made and lost the most on Arbitrum One today, and when a few wallets took it all. | Per call |
+| <img src="skills/robinhood-pulse/icon.svg" width="40" height="40" alt=""> | [Robinhood Chain Pulse](skills/robinhood-pulse) | Robinhood Chain's day in one answer: volume vs yesterday, the venue race, stock tokens, top tokens and movers. | Per call |
+| <img src="skills/robinhood-winning-tokens/icon.svg" width="40" height="40" alt=""> | [Robinhood Chain Winning Tokens](skills/robinhood-winning-tokens) | Where traders made and lost the most on Robinhood Chain today, stock tokens marked, and when a few wallets took it all. | Per call |
 
 ### DeFi
 

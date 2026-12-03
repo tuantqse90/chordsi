@@ -4,8 +4,8 @@
     "name": "Chord"
   },
   "metadata": {
-    "description": "ChordSI: 46 web3 skills for agents, built and run by Chord (chordsi.xyz)",
-    "version": "c680269e"
+    "description": "ChordSI: 64 web3 skills for agents, built and run by Chord (chordsi.xyz)",
+    "version": "6752f6ea"
   },
   "plugins": [
     {
@@ -40,7 +40,15 @@
         "./skills/bsc-movers",
         "./skills/bsc-big-trades",
         "./skills/bsc-token-pnl",
-        "./skills/bsc-early-buyers"
+        "./skills/bsc-early-buyers",
+        "./skills/arbitrum-movers",
+        "./skills/arbitrum-big-trades",
+        "./skills/arbitrum-token-pnl",
+        "./skills/arbitrum-early-buyers",
+        "./skills/robinhood-movers",
+        "./skills/robinhood-big-trades",
+        "./skills/robinhood-token-pnl",
+        "./skills/robinhood-early-buyers"
       ]
     },
     {
@@ -55,7 +63,13 @@
         "./skills/wallet-pnl",
         "./skills/bsc-top-traders",
         "./skills/bsc-smart-buys",
-        "./skills/bsc-trader-score"
+        "./skills/bsc-trader-score",
+        "./skills/arbitrum-top-traders",
+        "./skills/arbitrum-smart-buys",
+        "./skills/arbitrum-trader-score",
+        "./skills/robinhood-top-traders",
+        "./skills/robinhood-smart-buys",
+        "./skills/robinhood-trader-score"
       ]
     },
     {
@@ -84,7 +98,11 @@
         "./skills/stablecoin-fx",
         "./skills/picks",
         "./skills/bsc-pulse",
-        "./skills/bsc-winning-tokens"
+        "./skills/bsc-winning-tokens",
+        "./skills/arbitrum-pulse",
+        "./skills/arbitrum-winning-tokens",
+        "./skills/robinhood-pulse",
+        "./skills/robinhood-winning-tokens"
       ]
     },
     {
