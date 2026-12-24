@@ -39,7 +39,7 @@ claude mcp add --transport http chordsi https://chordsi.xyz/mcp
 
 ## API key and cost
 
-Skills read `CHORD_API_KEY`. Get one free at [chordsi.xyz/me](https://chordsi.xyz/me): sign in with Google, email (the same account as getchord.xyz) or a browser wallet. Installing is free. Trade skills are free to call. Every key gets 300 calls and 5 Ask Chord questions free in any 30 days; after that a call costs $0.006 and a question $0.05, taken from a credit you top up with one signed USDC transfer (USDG on Robinhood Chain) on Monad, Avalanche, Robinhood Chain, Arc or Arbitrum.
+Skills read `CHORD_API_KEY`. Get one free at [chordsi.xyz/me](https://chordsi.xyz/me): sign in with Google, email (the same account as getchord.xyz) or a browser wallet. Installing is free. Trade skills are free to call. Every key gets 10,000 calls and 5 Ask Chord questions free in any 30 days; after that a call costs $0.0003 and a question $0.05, taken from a credit you top up with one signed USDC transfer (USDG on Robinhood Chain) on Monad, Avalanche, Robinhood Chain, Arc or Arbitrum.
 
 ## Skills
 
