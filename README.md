@@ -1,6 +1,6 @@
 # ChordSI skills
 
-64 web3 skills for AI agents, built and run by [Chord](https://getchord.xyz). Trade on eight EVM chains and Solana,
+64 web3 skills for AI agents, built and run by [Chord](https://getchord.xyz). Trade on EVM chains and Solana,
 check a token before buying, follow smart money, read any wallet, and read the stock and crypto market. Every skill is a
 folder with a `SKILL.md` and a small Python script (standard library only) that calls the Chord API.
 
